@@ -1,0 +1,234 @@
+/* ============ إعدادات عامة ============ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Tajawal', 'Segoe UI', Tahoma, Arial, sans-serif;
+  background: #060b1a;
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(30, 60, 120, 0.35) 0%, transparent 45%),
+    radial-gradient(circle at 85% 10%, rgba(90, 30, 140, 0.25) 0%, transparent 40%),
+    radial-gradient(circle at 50% 90%, rgba(20, 50, 110, 0.3) 0%, transparent 50%),
+    linear-gradient(180deg, #050912 0%, #0a1226 50%, #060a18 100%);
+  background-attachment: fixed;
+  color: #e8ecf7;
+  min-height: 100vh;
+  direction: rtl;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px 18px 60px;
+}
+
+/* ============ الهيدر / اسم الموقع ============ */
+header {
+  text-align: center;
+  padding: 36px 10px 20px;
+}
+
+.site-title {
+  display: inline-block;
+  font-size: 28px;
+  font-weight: 900;
+  color: #00e5ff;
+  text-decoration: none;
+  letter-spacing: 1px;
+  text-shadow:
+    0 0 5px #00e5ff,
+    0 0 15px #00e5ff,
+    0 0 30px #0091ff,
+    0 0 45px #0091ff;
+  animation: flicker 3.5s infinite alternate;
+}
+
+.site-subtitle {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #7fa8d9;
+  opacity: 0.8;
+  letter-spacing: 0.5px;
+}
+
+@keyframes flicker {
+  0%, 96%, 100% {
+    text-shadow:
+      0 0 5px #00e5ff,
+      0 0 15px #00e5ff,
+      0 0 30px #0091ff,
+      0 0 45px #0091ff;
+  }
+  97% {
+    text-shadow: 0 0 2px #00e5ff;
+  }
+}
+
+/* ============ صناديق العناوين الرئيسية (بنفسجي نيون) ============ */
+.category-box {
+  background: linear-gradient(145deg, rgba(70, 20, 110, 0.35), rgba(40, 10, 70, 0.45));
+  border: 2px solid #b829f7;
+  border-radius: 16px;
+  padding: 22px 24px;
+  margin-bottom: 26px;
+  box-shadow:
+    0 0 10px rgba(184, 41, 247, 0.55),
+    0 0 25px rgba(184, 41, 247, 0.3),
+    inset 0 0 20px rgba(184, 41, 247, 0.08);
+  animation: fadeUp 0.6s ease both;
+}
+
+.category-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: #e08cff;
+  text-shadow:
+    0 0 6px #b829f7,
+    0 0 16px #b829f7,
+    0 0 28px #8a1fd1;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(184, 41, 247, 0.35);
+}
+
+/* ============ العناوين الفرعية (أورانج نيون) ============ */
+.subtitle-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.subtitle-link {
+  display: block;
+  font-size: 16px;
+  color: #ff9a2e;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  text-shadow:
+    0 0 4px #ff9a2e,
+    0 0 12px #ff7b00;
+  transition: all 0.25s ease;
+  background: rgba(255, 154, 46, 0.04);
+}
+
+.subtitle-link::before {
+  content: "◂ ";
+  opacity: 0.7;
+}
+
+.subtitle-link:hover,
+.subtitle-link:focus {
+  background: rgba(255, 154, 46, 0.14);
+  border-color: rgba(255, 154, 46, 0.5);
+  box-shadow: 0 0 15px rgba(255, 154, 46, 0.35);
+  transform: translateX(-4px);
+}
+
+.empty-note {
+  color: #6c7fa3;
+  font-size: 14px;
+  padding: 6px 4px;
+}
+
+/* ============ صفحة القصة ============ */
+.back-link {
+  display: inline-block;
+  margin-bottom: 22px;
+  color: #6fd8ff;
+  text-decoration: none;
+  font-size: 14px;
+  border: 1px solid rgba(111, 216, 255, 0.4);
+  padding: 8px 16px;
+  border-radius: 30px;
+  text-shadow: 0 0 6px rgba(111, 216, 255, 0.6);
+  transition: all 0.25s ease;
+}
+
+.back-link:hover {
+  background: rgba(111, 216, 255, 0.1);
+  box-shadow: 0 0 12px rgba(111, 216, 255, 0.4);
+}
+
+.story-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: #ff9a2e;
+  text-shadow:
+    0 0 6px #ff9a2e,
+    0 0 18px #ff7b00,
+    0 0 32px #ff5e00;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.story-category-tag {
+  display: inline-block;
+  font-size: 12px;
+  color: #b829f7;
+  margin-bottom: 24px;
+  opacity: 0.85;
+}
+
+.story-box {
+  background: linear-gradient(160deg, rgba(80, 25, 130, 0.4), rgba(35, 10, 65, 0.5));
+  border: 2px solid #b829f7;
+  border-radius: 20px;
+  padding: 30px 26px;
+  box-shadow:
+    0 0 12px rgba(184, 41, 247, 0.5),
+    0 0 30px rgba(184, 41, 247, 0.25),
+    inset 0 0 25px rgba(184, 41, 247, 0.08);
+  animation: growBox 0.5s ease both;
+}
+
+.story-text {
+  color: #050608;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 12px;
+  padding: 22px 20px;
+  font-size: 17px;
+  line-height: 2.1;
+  font-weight: 500;
+}
+
+.story-text p {
+  margin-bottom: 16px;
+}
+
+.story-text p:last-child {
+  margin-bottom: 0;
+}
+
+@keyframes growBox {
+  from { opacity: 0; transform: scale(0.97); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.not-found {
+  text-align: center;
+  padding: 60px 20px;
+  color: #7fa8d9;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 10px 10px;
+  color: #47608c;
+  font-size: 12px;
+}
